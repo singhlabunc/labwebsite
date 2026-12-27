@@ -1,0 +1,13 @@
+# GitHub Pages builds this site with Jekyll. Only pages with front matter
+# (the --- lines at the top) are processed; every other file is copied as is.
+collections:
+  members:
+    output: false        # members are listed on people.html, not given their own pages
+
+exclude:
+  - README.md
+  - CONTRIBUTING.md
+  - scripts/
+  - Gemfile
+  - Gemfile.lock
+  - vendor/

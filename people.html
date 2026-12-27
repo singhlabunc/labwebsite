@@ -1,3 +1,6 @@
+---
+# Front matter: tells Jekyll to fill in the Team list below from _members/.
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -71,7 +74,7 @@
   }
   </script>
 
-  <link rel="stylesheet" href="style.css?v=19">
+  <link rel="stylesheet" href="style.css?v=20">
   <link rel="stylesheet" href="assets/banners.css?v=2">
 </head>
 
@@ -158,6 +161,43 @@
         </div>
       </div>
     </section>
+
+    {%- if site.members.size > 0 %}
+    <section id="team">
+      <div class="container">
+        <h2>Team</h2>
+        <!-- Generated from the files in _members/ (one per person). To add
+             yourself, follow CONTRIBUTING.md; don't edit this list directly. -->
+        {%- assign groups = "PhD students|Research staff|Post-baccalaureate researchers|Undergraduate researchers" | split: "|" -%}
+        {%- for g in groups -%}
+          {%- assign people = site.members | where: "group", g | sort: "name" -%}
+          {%- if people.size > 0 %}
+        <h3 class="team-group">{{ g }}</h3>
+        <ul class="team-grid">
+          {%- for m in people %}
+          <li class="member">
+            <img class="member-photo" src="{{ m.photo | default: 'assets/people/placeholder.svg' }}" alt="{{ m.name | escape }}" width="112" height="112" loading="lazy">
+            <div>
+              <h4>{% if m.website %}<a href="{{ m.website }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}</h4>
+              <p class="member-role">{{ m.program }}{% if m.joined %} · since {{ m.joined }}{% endif %}</p>
+              {{ m.content | markdownify }}
+              {%- capture links -%}
+                {%- if m.github %} · <a href="https://github.com/{{ m.github }}">GitHub</a>{% endif -%}
+                {%- if m.linkedin %} · <a href="{{ m.linkedin }}">LinkedIn</a>{% endif -%}
+                {%- if m.scholar %} · <a href="{{ m.scholar }}">Scholar</a>{% endif -%}
+              {%- endcapture -%}
+              {%- if links != "" %}
+              <p class="member-links">{{ links | remove_first: " · " }}</p>
+              {%- endif %}
+            </div>
+          </li>
+          {%- endfor %}
+        </ul>
+          {%- endif -%}
+        {%- endfor %}
+      </div>
+    </section>
+    {%- endif %}
 
     <section id="join" class="tint">
       <div class="container">
