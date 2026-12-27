@@ -3,7 +3,7 @@ Run: python3 scripts/check_members.py   (CI runs it on every pull request)"""
 import pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-GROUPS = {"PhD students", "Research staff", "Post-baccalaureate researchers", "Undergraduate researchers"}
+GROUPS = {"PhD students", "Research staff", "Undergraduate researchers"}
 REQUIRED = ["name", "group", "program", "joined", "photo"]
 MAX_KB = 300
 errors = []

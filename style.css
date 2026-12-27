@@ -131,7 +131,8 @@ nav ul a:hover {
   color: var(--text);
 }
 
-nav ul a[aria-current="page"] {
+nav ul a[aria-current="page"],
+.nav-extra a[aria-current="page"] {
   color: var(--text);
   font-weight: 600;
   text-decoration: underline;
