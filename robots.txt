@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://satsinghlab.com/sitemap.xml
+Sitemap: https://singhlab.cc/sitemap.xml
