@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Getting started II: mini-projects · Singh Lab</title>
+
+  <meta
+    name="description"
+    content="Mini-projects for students getting started with the Singh Lab at UNC Chapel Hill: fixed points of a trained RNN, and a plume-tracking agent."
+  >
+
+  <link rel="canonical" href="https://singhlab.cc/notes/mini-projects.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Singh Lab">
+  <meta property="og:title" content="Getting started II: mini-projects · Singh Lab">
+  <meta property="og:description" content="Mini-projects for students getting started with the Singh Lab at UNC Chapel Hill: fixed points of a trained RNN, and a plume-tracking agent.">
+  <meta property="og:url" content="https://singhlab.cc/notes/mini-projects.html">
+  <meta property="og:image" content="https://singhlab.cc/assets/og-image.png?v=3">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Singh Lab: Principles of Intelligence in Natural and Engineered Systems (PINES), UNC Chapel Hill">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="../style.css?v=21">
+  <link rel="stylesheet" href="../assets/banners.css?v=2">
+</head>
+
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <a class="site-name" href="../">Singh Lab</a>
+
+        <ul>
+          <li><a href="../">About</a></li>
+          <li><a href="../people.html">People</a></li>
+          <li><a href="../research.html">Research</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="../notes/" aria-current="page">Notes</a></li>
+        </ul>
+
+        <div class="nav-extra">
+          <a href="../join.html"><span aria-hidden="true">🎓</span> Join</a>
+          <a href="../contact.html#collaborators">Collaborate</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <article class="note">
+      <div class="container">
+        <p class="note-back"><a href="./">← All notes</a></p>
+
+        <h2>Getting started II: mini-projects</h2>
+
+        <h3>Fixed points of a trained RNN</h3>
+        <p>Train an RNN on the 3-bit flip-flop (3BFF) task and try to extract its fixed points.</p>
+        <ol>
+          <li>Generate synthetic data for the task.</li>
+          <li>Write the training and test loop in PyTorch.</li>
+          <li>Plot the first three principal components of the hidden states, using PCA from scikit-learn.</li>
+          <li>Find the fixed points of the RNN and add them to the same plot.</li>
+          <li>Compare with <a href="https://arxiv.org/abs/1907.08549">the universality paper</a>, and across two or more random seeds.</li>
+        </ol>
+
+        <h3>Look inside a plume-tracking agent</h3>
+        <p>Using the <a href="https://github.com/BruntonUWBio/plumetracknets">plumetracknets code</a>, train or evaluate an agent and view its RNN activity over time. <a href="https://github.com/BruntonUWBio/plumetracknets/blob/main/code/ppo/report_common_subspace.ipynb">This notebook</a> is a good place to start.</p>
+
+        <p>For background, see <a href="getting-started.html">Getting started I: readings and videos</a>.</p>
+      </div>
+    </article>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 Singh Lab · University of North Carolina at Chapel Hill
+    </div>
+  </footer>
+
+  <!-- Default Statcounter code for www.satsinghlab.com
+  http://www.satsinghlab.com -->
+  <script type="text/javascript">
+  var sc_project=13357167;
+  var sc_invisible=1;
+  var sc_security="1e96510b";
+  </script>
+  <script type="text/javascript"
+  src="https://www.statcounter.com/counter/counter.js"
+  async></script>
+  <noscript><div class="statcounter"><a title="Web Analytics"
+  href="https://statcounter.com/" target="_blank"><img
+  class="statcounter"
+  src="https://c.statcounter.com/13357167/0/1e96510b/1/"
+  alt="Web Analytics"
+  referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+  <!-- End of Statcounter Code -->
+
+</body>
+</html>
