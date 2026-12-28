@@ -868,11 +868,39 @@ h2::after {
   margin-top: 12px;
 }
 
+/* the PINES forest: smooth trees turning into pixel trees, above the footer on
+   pages that don't already end in a divider graphic (see the :has rules below) */
+footer::before {
+  content: "";
+  display: block;
+  height: 94px;
+  margin-top: 28px;
+  border-bottom: 1px solid var(--border);
+  background: url("assets/pines-strip.svg") center bottom / cover no-repeat;
+}
+
+@media (max-width: 600px) {
+  footer::before {
+    height: 72px;
+  }
+}
+
+footer .container {
+  padding-top: 14px;
+}
+
 footer {
-  border-top: 1px solid var(--border);
-  padding: 14px 0;
+  padding: 0 0 14px;
   color: var(--muted);
   font-size: 0.95rem;
+}
+
+main:has(.section-divider) + footer {
+  border-top: 1px solid var(--border);
+}
+
+main:has(.section-divider) + footer::before {
+  display: none;
 }
 
 @media (max-width: 700px) {
