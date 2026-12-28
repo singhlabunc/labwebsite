@@ -817,6 +817,71 @@ h2::after {
   font-size: 0.92rem;
 }
 
+/* note pages are long lists of links: keep them tight and easy to scan */
+.note {
+  font-size: 0.97rem;
+  line-height: 1.4;
+}
+
+.note .container {
+  max-width: 820px;
+}
+
+.note h3 {
+  margin: 22px 0 6px;
+  padding-bottom: 4px;
+  border-bottom: 2px solid var(--border);
+  font-size: 1.15rem;
+}
+
+.note h4 {
+  margin: 12px 0 3px;
+  color: var(--link);
+  font-size: 0.97rem;
+}
+
+.note p {
+  margin: 0 0 8px;
+}
+
+.note .legend {
+  color: var(--muted);
+  font-size: 0.87rem;
+}
+
+.note ol {
+  margin: 0 0 8px;
+  padding-left: 24px;
+}
+
+.note .reading-list {
+  margin-bottom: 8px;
+}
+
+.note .reading-list li {
+  padding: 3px 0;
+  border-top: none;
+}
+
+.note .reading-list .ref {
+  font-size: 0.87rem;
+}
+
+/* icon in its own column, so titles line up and wrapped lines stay indented */
+.note .icons li {
+  position: relative;
+  padding-left: 28px;
+}
+
+.note .icons .icon {
+  position: absolute;
+  left: 0;
+}
+
+.note .icons .sub {
+  margin-left: 28px;
+}
+
 .contact-list {
   display: grid;
   grid-template-columns: max-content 1fr;
@@ -868,39 +933,32 @@ h2::after {
   margin-top: 12px;
 }
 
-/* the PINES forest: smooth trees turning into pixel trees, above the footer on
-   pages that don't already end in a divider graphic (see the :has rules below) */
-footer::before {
-  content: "";
-  display: block;
-  height: 94px;
-  margin-top: 28px;
-  border-bottom: 1px solid var(--border);
-  background: url("assets/pines-strip.svg") center bottom / cover no-repeat;
-}
-
-@media (max-width: 600px) {
-  footer::before {
-    height: 72px;
-  }
-}
-
-footer .container {
-  padding-top: 14px;
-}
-
 footer {
-  padding: 0 0 14px;
+  border-top: 1px solid var(--border);
+  padding: 14px 0;
   color: var(--muted);
   font-size: 0.95rem;
 }
 
-main:has(.section-divider) + footer {
-  border-top: 1px solid var(--border);
+/* the PINES forest: smooth trees turning into pixel trees. A link at the top of
+   the footer, on pages that don't already end in a divider graphic */
+.pines-strip {
+  display: block;
+  height: 94px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+  background: url("assets/pines-strip.svg") center bottom / cover no-repeat;
 }
 
-main:has(.section-divider) + footer::before {
-  display: none;
+footer:has(.pines-strip) {
+  border-top: none;
+  padding-top: 28px;
+}
+
+@media (max-width: 600px) {
+  .pines-strip {
+    height: 72px;
+  }
 }
 
 @media (max-width: 700px) {

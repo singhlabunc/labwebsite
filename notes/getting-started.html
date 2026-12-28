@@ -26,7 +26,7 @@
   <meta property="og:image:alt" content="Singh Lab: Principles of Intelligence in Natural and Engineered Systems (PINES), UNC Chapel Hill">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="stylesheet" href="../style.css?v=22">
+  <link rel="stylesheet" href="../style.css?v=23">
   <link rel="stylesheet" href="../assets/banners.css?v=2">
 </head>
 
@@ -61,59 +61,90 @@
 
         <h2>Getting started I: readings and videos</h2>
 
-        <p>Only some of this will be relevant to you.</p>
+        <p>Start with the essentials, then pick a topic.</p>
+        <p class="legend">💻 hands-on · 🎥 video · 📄 paper · 🧪 mini-project · 📚 reference</p>
+
+        <h3>Essential</h3>
+        <ul class="reading-list icons">
+          <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://github.com/skills/introduction-to-github">Introduction to GitHub</a> <span class="ref">GitHub Skills · branches, commits, pull requests</span></li>
+          <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="mini-projects.html#warm-up">Python and PyTorch</a> <span class="ref">warm-up exercises in Getting started II</span></li>
+          <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://compneuro.neuromatch.io/tutorials/W1D4_DimensionalityReduction/student/W1D4_Tutorial1.html">Geometric view of data</a> <span class="ref">Neuromatch tutorial</span></li>
+          <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://compneuro.neuromatch.io/tutorials/W1D4_DimensionalityReduction/student/W1D4_Tutorial2.html">Principal component analysis (PCA)</a> <span class="ref">Neuromatch tutorial</span></li>
+        </ul>
 
         <h3>RNNs and dynamical systems</h3>
-        <ul class="reading-list">
-          <li><span role="img" aria-label="Video">🎥</span> <a href="https://www.youtube.com/playlist?list=PLkBQOLLbi18NamPEHJnnljSC-4hWGvsJK">Linear Systems</a> <span class="ref">· Neuromatch lectures</span></li>
-          <li><a href="https://doi.org/10.1162/NECO_a_00409">Opening the Black Box: Low-Dimensional Dynamics in High-Dimensional Recurrent Neural Networks</a> <span class="ref">· Sussillo &amp; Barak · Neural Computation, 2013</span></li>
-          <li><a href="https://arxiv.org/abs/1907.08549">Universality and individuality in neural dynamics across large populations of recurrent networks</a> <span class="ref">· Maheswaranathan et al. · 2019</span></li>
-          <li><a href="https://www.annualreviews.org/content/journals/10.1146/annurev-neuro-092619-094115">Computation Through Neural Population Dynamics</a> <span class="ref">· Vyas et al. · Annual Review of Neuroscience, 2020 (full survey)</span></li>
+        <ul class="reading-list icons">
+          <li><span class="icon" role="img" aria-label="Video" title="Video">🎥</span><a href="https://www.youtube.com/playlist?list=PLkBQOLLbi18NamPEHJnnljSC-4hWGvsJK">Linear Systems</a> <span class="ref">Neuromatch lectures</span></li>
+          <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://compneuro.neuromatch.io/tutorials/W2D3_LinearSystems/student/W2D3_Tutorial1.html">Linear dynamical systems</a> <span class="ref">Neuromatch tutorial</span></li>
+          <li><span class="icon" role="img" aria-label="Video" title="Video">🎥</span><a href="https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/recurrent-neural-networks-for-cognitive-neuroscience/">Recurrent Neural Networks for Cognitive Neuroscience</a> <span class="ref">Robert Guangyu Yang · MIT ·</span>
+            <a href="https://colab.research.google.com/github/gyyang/nn-brain/blob/master/RNN_tutorial.ipynb">exercises</a> <span class="ref">·</span>
+            <a href="https://colab.research.google.com/drive/1UL8DkhThsepHxPTVIPg8DpzVgCge6_7q">with answers</a></li>
+          <li><span class="icon" role="img" aria-label="Video" title="Video">🎥</span><a href="https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/linear-analysis-of-rnn-dynamics/">Linear Analysis of RNN Dynamics</a> <span class="ref">Eli Pollock · MIT · linearizing around fixed points ·</span>
+            <a href="https://colab.research.google.com/drive/1VN4C8UWdTSvQ7LJ5FyaCVPNsDWOVVqm0">exercises</a></li>
+          <li><span class="icon" role="img" aria-label="Paper" title="Paper">📄</span><a href="https://www.annualreviews.org/content/journals/10.1146/annurev-neuro-092619-094115">Computation Through Neural Population Dynamics</a> <span class="ref">Vyas et al. · Annual Review of Neuroscience, 2020 (full survey)</span></li>
+          <li><span class="icon" role="img" aria-label="Paper" title="Paper">📄</span><a href="https://doi.org/10.1162/NECO_a_00409">Opening the Black Box: Low-Dimensional Dynamics in High-Dimensional Recurrent Neural Networks</a> <span class="ref">Sussillo &amp; Barak · Neural Computation, 2013</span></li>
+          <li><span class="icon" role="img" aria-label="Paper" title="Paper">📄</span><a href="https://arxiv.org/abs/1907.08549">Universality and individuality in neural dynamics across large populations of recurrent networks</a> <span class="ref">Maheswaranathan et al. · 2019</span></li>
+          <li><span class="icon" role="img" aria-label="Mini-project" title="Mini-project">🧪</span>Mini-project: <a href="mini-projects.html#fixed-points">Fixed points of a trained RNN</a></li>
         </ul>
 
-        <h3>Dynamical similarity analysis</h3>
-        <ul class="reading-list">
-          <li><a href="https://arxiv.org/abs/2306.10168">Beyond Geometry: Comparing the Temporal Structure of Computation in Neural Circuits with Dynamical Similarity Analysis</a> <span class="ref">· Ostrow et al. · 2023 (DSA)</span><br>
-            <span role="img" aria-label="Video">🎥</span> <a href="https://www.youtube.com/watch?v=FHikIsQFQvM">Video explaining the paper</a> <span class="ref">· Mitchell Ostrow · Neuromatch</span></li>
-          <li><a href="https://arxiv.org/abs/2510.25943">InputDSA: Demixing then Comparing Recurrent and Externally Driven Dynamics</a> <span class="ref">· Huang, Ostrow et al. · 2025</span><br>
-            <span role="img" aria-label="Video">🎥</span> <a href="https://www.youtube.com/watch?v=KZMpTeVEmdc">Video explaining the paper</a> <span class="ref">· Ann Huang · CoSyNe 2026, in the Session 7 recording</span></li>
+        <h4>Dynamical similarity analysis</h4>
+        <ul class="reading-list icons">
+          <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://neuroai.neuromatch.io/w1d3-tutorial5">DSA tutorial</a> <span class="ref">Neuromatch NeuroAI</span></li>
+          <li><span class="icon" role="img" aria-label="Paper" title="Paper">📄</span><a href="https://arxiv.org/abs/2306.10168">Beyond Geometry: Comparing the Temporal Structure of Computation in Neural Circuits with Dynamical Similarity Analysis</a> <span class="ref">Ostrow et al. · 2023 (DSA)</span></li>
+          <li class="sub"><span class="icon" role="img" aria-label="Video" title="Video">🎥</span><a href="https://www.youtube.com/watch?v=FHikIsQFQvM">Video explaining the paper</a> <span class="ref">Mitchell Ostrow · Neuromatch</span></li>
+          <li><span class="icon" role="img" aria-label="Paper" title="Paper">📄</span><a href="https://arxiv.org/abs/2510.25943">InputDSA: Demixing then Comparing Recurrent and Externally Driven Dynamics</a> <span class="ref">Huang, Ostrow et al. · 2025</span></li>
+          <li class="sub"><span class="icon" role="img" aria-label="Video" title="Video">🎥</span><a href="https://www.youtube.com/watch?v=KZMpTeVEmdc">Video explaining the paper</a> <span class="ref">Ann Huang · CoSyNe 2026, in the Session 7 recording</span></li>
         </ul>
 
-        <h3>Agents</h3>
-        <ul class="reading-list">
-          <li><span role="img" aria-label="Video">🎥</span> <a href="https://neuro-agent-models.github.io/">NeuroAgents workshop 2026</a> <span class="ref">· talks</span></li>
-          <li><span role="img" aria-label="Video">🎥</span> <a href="https://neuro-agent-models.github.io/2025/index.html#schedule">NeuroAgents workshop 2025</a> <span class="ref">· talks</span></li>
+        <h3>Reinforcement learning and agents</h3>
+        <ul class="reading-list icons">
+          <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://docs.pytorch.org/tutorials/intermediate/reinforcement_q_learning.html">Reinforcement Learning (DQN) tutorial</a> <span class="ref">PyTorch · train an agent to balance a pole</span></li>
+          <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://gymnasium.farama.org/introduction/create_custom_env/">Create a custom environment</a> <span class="ref">Gymnasium</span></li>
+          <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://pettingzoo.farama.org/tutorials/custom_environment/">Create a custom multi-agent environment</a> <span class="ref">PettingZoo</span></li>
+          <li><span class="icon" role="img" aria-label="Video" title="Video">🎥</span><a href="https://neuro-agent-models.github.io/">NeuroAgents workshop 2026</a> <span class="ref">talks</span></li>
+          <li><span class="icon" role="img" aria-label="Video" title="Video">🎥</span><a href="https://neuro-agent-models.github.io/2025/index.html#schedule">NeuroAgents workshop 2025</a> <span class="ref">talks</span></li>
         </ul>
 
-        <h3>Plume tracking</h3>
-        <ul class="reading-list">
-          <li><a href="https://www.nature.com/articles/s42256-022-00599-w">Emergent behaviour and neural dynamics in artificial agents tracking odour plumes</a> <span class="ref">· Singh et al. · Nature Machine Intelligence, 2023</span></li>
-          <li><a href="https://github.com/BruntonUWBio/plumetracknets">Code: plumetracknets</a> <span class="ref">· GitHub</span></li>
-          <li><span role="img" aria-label="Video">🎥</span> <a href="https://www.youtube.com/watch?v=uaLRWADUXb8">Tracking turbulent plumes with deep reinforcement learning</a> <span class="ref">· Bing W. Brunton</span></li>
-          <li><span role="img" aria-label="Video">🎥</span> <a href="https://www.youtube.com/watch?v=FCQe1PEe4I8">Telluride Neuromorphic Workshop 2023, Day 13</a></li>
+        <h4>Kinematically embodied models: plume tracking</h4>
+        <ul class="reading-list icons">
+          <li><span class="icon" role="img" aria-label="Paper" title="Paper">📄</span><a href="https://www.nature.com/articles/s42256-022-00599-w">Emergent behaviour and neural dynamics in artificial agents tracking odour plumes</a> <span class="ref">Singh et al. · Nature Machine Intelligence, 2023</span></li>
+          <li><span class="icon" role="img" aria-label="Video" title="Video">🎥</span><a href="https://www.youtube.com/watch?v=uaLRWADUXb8">Tracking turbulent plumes with deep reinforcement learning</a> <span class="ref">Bing W. Brunton</span></li>
+          <li><span class="icon" role="img" aria-label="Video" title="Video">🎥</span><a href="https://www.youtube.com/watch?v=FCQe1PEe4I8">Telluride Neuromorphic Workshop 2023, Day 13</a></li>
+          <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://github.com/BruntonUWBio/plumetracknets">Code: plumetracknets</a> <span class="ref">GitHub</span></li>
+          <li><span class="icon" role="img" aria-label="Mini-project" title="Mini-project">🧪</span>Mini-project: <a href="mini-projects.html#plume-agent">Look inside a plume-tracking agent</a></li>
         </ul>
 
-        <h3>Embodied and neuromechanical models</h3>
-        <ul class="reading-list">
-          <li><a href="https://arxiv.org/abs/2601.08056">The embodied brain: Bridging the brain, body, and behavior with biorealistic neuromechanical models</a> <span class="ref">· Wang-Chen &amp; Ramdya · 2026</span></li>
+        <h4>Neuromechanical models</h4>
+        <ul class="reading-list icons">
+          <li><span class="icon" role="img" aria-label="Paper" title="Paper">📄</span><a href="https://arxiv.org/abs/2601.08056">The embodied brain: Bridging the brain, body, and behavior with biorealistic neuromechanical models</a> <span class="ref">Wang-Chen &amp; Ramdya · 2026</span></li>
         </ul>
 
-        <h3>Free online courses</h3>
-        <ul class="reading-list">
-          <li><a href="https://missing.csail.mit.edu/">The Missing Semester of Your CS Education</a> <span class="ref">· MIT · command line, editors, version control and other everyday tools</span></li>
-          <li><a href="https://software-carpentry.org/lessons/index.html">Software Carpentry</a> <span class="ref">· lessons</span></li>
-          <li><a href="https://datacarpentry.org/lessons/">Data Carpentry</a> <span class="ref">· lessons</span></li>
-          <li><span role="img" aria-label="Video">🎥</span> <a href="https://www.youtube.com/@neuromatchacademy/courses">Neuromatch</a> <span class="ref">· deep learning, NeuroAI and computational neuroscience playlists</span></li>
+        <h3>Reference material</h3>
+        <ul class="reading-list icons">
+          <li><span class="icon" role="img" aria-label="Reference" title="Reference">📚</span><a href="https://compneuro.neuromatch.io/">Neuromatch Computational Neuroscience</a> <span class="ref">neural data analysis, mathematical modeling, dynamics, RL</span></li>
+          <li><span class="icon" role="img" aria-label="Reference" title="Reference">📚</span><a href="https://deeplearning.neuromatch.io/">Neuromatch Deep Learning</a> <span class="ref">neural networks, optimization, representations</span></li>
+          <li><span class="icon" role="img" aria-label="Reference" title="Reference">📚</span><a href="https://neuroai.neuromatch.io/">Neuromatch NeuroAI</a> <span class="ref"><strong>Advanced</strong> · connections between natural and artificial intelligence</span></li>
+          <li><span class="icon" role="img" aria-label="Video" title="Video">🎥</span><a href="https://www.youtube.com/@neuromatchacademy/courses">Neuromatch playlists</a> <span class="ref">lecture videos for the courses above</span></li>
+          <li><span class="icon" role="img" aria-label="Video" title="Video">🎥</span><a href="https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/seminar-series/">Brain and Cognitive Sciences Computational Tutorials</a> <span class="ref"><strong>Advanced</strong> · MIT</span></li>
+          <li><span class="icon" role="img" aria-label="Reference" title="Reference">📚</span><a href="https://missing.csail.mit.edu/">The Missing Semester of Your CS Education</a> <span class="ref">MIT · command line, editors, version control and other everyday tools</span></li>
+          <li><span class="icon" role="img" aria-label="Reference" title="Reference">📚</span><a href="https://goodresearch.dev/">The Good Research Code Handbook</a> <span class="ref">organizing research code</span></li>
+          <li><span class="icon" role="img" aria-label="Reference" title="Reference">📚</span><a href="https://software-carpentry.org/lessons/index.html">Software Carpentry</a> <span class="ref">lessons</span></li>
+          <li><span class="icon" role="img" aria-label="Reference" title="Reference">📚</span><a href="https://datacarpentry.org/lessons/">Data Carpentry</a> <span class="ref">lessons</span></li>
         </ul>
 
-
-        <p>See also: <a href="mini-projects.html">Getting started II: mini-projects</a> · <a href="coursework.html">Suggested coursework for UNC undergrads</a></p>
+        <p>See also: <a href="mini-projects.html">Getting started II: mini-projects and warm-up exercises</a> · <a href="coursework.html">Suggested coursework for UNC undergrads</a></p>
       </div>
     </article>
 
   </main>
 
   <footer>
+    <a
+      class="pines-strip"
+      href="https://www.ncpedia.org/tree-pine"
+      title="Why pines? The pine is North Carolina's state tree"
+      aria-label="Why pines? The pine is North Carolina's state tree"
+    ></a>
     <div class="container">
       © 2026 Singh Lab · University of North Carolina at Chapel Hill
     </div>
