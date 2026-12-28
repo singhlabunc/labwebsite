@@ -840,6 +840,13 @@ h2::after {
   font-size: 0.97rem;
 }
 
+.note h5 {
+  margin: 0.6rem 0 0.2rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
 .note p {
   margin: 0 0 8px;
 }
