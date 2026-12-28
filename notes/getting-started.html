@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Getting started I: readings and videos · Singh Lab</title>
+  <title>Getting started guide · Singh Lab</title>
 
   <meta
     name="description"
-    content="Readings, videos and free online courses for students getting started with the Singh Lab at UNC Chapel Hill."
+    content="Tutorials, readings, videos and mini-projects for students getting started with the Singh Lab at UNC Chapel Hill."
   >
 
   <link rel="canonical" href="https://singhlab.cc/notes/getting-started.html">
@@ -17,8 +17,8 @@
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Singh Lab">
-  <meta property="og:title" content="Getting started I: readings and videos · Singh Lab">
-  <meta property="og:description" content="Readings, videos and free online courses for students getting started with the Singh Lab at UNC Chapel Hill.">
+  <meta property="og:title" content="Getting started guide · Singh Lab">
+  <meta property="og:description" content="Tutorials, readings, videos and mini-projects for students getting started with the Singh Lab at UNC Chapel Hill.">
   <meta property="og:url" content="https://singhlab.cc/notes/getting-started.html">
   <meta property="og:image" content="https://singhlab.cc/assets/og-image.png?v=3">
   <meta property="og:image:width" content="1200">
@@ -59,15 +59,23 @@
       <div class="container">
         <p class="note-back"><a href="./">← All notes</a></p>
 
-        <h2>Getting started I: readings and videos</h2>
+        <h2>Getting started guide</h2>
 
-        <p>Start with the essentials, then pick a topic.</p>
+        <p>Start with the essentials, then pick a topic and try its mini-project.</p>
         <p class="legend">💻 hands-on · 🎥 video · 📄 paper · 🧪 mini-project · 📚 reference</p>
 
-        <h3>Essential</h3>
+        <h3 id="warm-up">Essential</h3>
         <ul class="reading-list icons">
+          <li><span class="icon" role="img" aria-label="Video" title="Video">🎥</span><a href="https://missing.csail.mit.edu/2026/course-shell/">Introduction to the shell</a> <span class="ref">MIT Missing Semester</span></li>
+          <li><span class="icon" role="img" aria-label="Video" title="Video">🎥</span><a href="https://missing.csail.mit.edu/2026/command-line-environment/">Command-line environment</a> <span class="ref">MIT Missing Semester · includes remote machines</span></li>
           <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://github.com/skills/introduction-to-github">Introduction to GitHub</a> <span class="ref">GitHub Skills · branches, commits, pull requests</span></li>
-          <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="mini-projects.html#warm-up">Python and PyTorch</a> <span class="ref">warm-up exercises in Getting started II</span></li>
+          <li><span class="icon" role="img" aria-label="Video" title="Video">🎥</span><a href="https://missing.csail.mit.edu/2026/version-control/">Version control and Git</a> <span class="ref">MIT Missing Semester</span></li>
+          <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://cs231n.github.io/python-numpy-tutorial/">Python and NumPy tutorial</a> <span class="ref">for beginners · Stanford CS231n · scientific Python</span></li>
+          <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://web.stanford.edu/class/cme193/syllabus.html">Scientific Python</a> <span class="ref">Stanford CME 193 · recommended notebooks:</span>
+            <a href="https://colab.research.google.com/drive/1lJm1Xvy2sr3ekwDiVA-79mHUM_DSwsk1">Linear algebra with NumPy</a> <span class="ref">(SVD, PCA),</span>
+            <a href="https://colab.research.google.com/drive/1DtJJg5sMi5pKg6A-yNJ7__uHvwmLUWHm">SciPy</a> <span class="ref">(optimization, root finding, integration),</span>
+            <a href="https://colab.research.google.com/drive/1UpPKuLeIp12Dt4TTAn2H_9zNoqM9NRLA">scikit-learn</a> <span class="ref">(regression, clustering, dimensionality reduction)</span></li>
+          <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://docs.pytorch.org/tutorials/beginner/basics/intro.html">PyTorch: Learn the Basics</a> <span class="ref">practical neural network training</span></li>
           <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://compneuro.neuromatch.io/tutorials/W1D4_DimensionalityReduction/student/W1D4_Tutorial1.html">Geometric view of data</a> <span class="ref">Neuromatch tutorial</span></li>
           <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://compneuro.neuromatch.io/tutorials/W1D4_DimensionalityReduction/student/W1D4_Tutorial2.html">Principal component analysis (PCA)</a> <span class="ref">Neuromatch tutorial</span></li>
         </ul>
@@ -84,7 +92,7 @@
           <li><span class="icon" role="img" aria-label="Paper" title="Paper">📄</span><a href="https://www.annualreviews.org/content/journals/10.1146/annurev-neuro-092619-094115">Computation Through Neural Population Dynamics</a> <span class="ref">Vyas et al. · Annual Review of Neuroscience, 2020 (full survey)</span></li>
           <li><span class="icon" role="img" aria-label="Paper" title="Paper">📄</span><a href="https://doi.org/10.1162/NECO_a_00409">Opening the Black Box: Low-Dimensional Dynamics in High-Dimensional Recurrent Neural Networks</a> <span class="ref">Sussillo &amp; Barak · Neural Computation, 2013</span></li>
           <li><span class="icon" role="img" aria-label="Paper" title="Paper">📄</span><a href="https://arxiv.org/abs/1907.08549">Universality and individuality in neural dynamics across large populations of recurrent networks</a> <span class="ref">Maheswaranathan et al. · 2019</span></li>
-          <li><span class="icon" role="img" aria-label="Mini-project" title="Mini-project">🧪</span>Mini-project: <a href="mini-projects.html#fixed-points">Fixed points of a trained RNN</a></li>
+          <li><span class="icon" role="img" aria-label="Mini-project" title="Mini-project">🧪</span>Mini-project: <a href="#fixed-points">Fixed points of a trained RNN</a></li>
         </ul>
 
         <h4>Dynamical similarity analysis</h4>
@@ -98,41 +106,80 @@
 
         <h3>Reinforcement learning and agents</h3>
         <ul class="reading-list icons">
-          <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://docs.pytorch.org/tutorials/intermediate/reinforcement_q_learning.html">Reinforcement Learning (DQN) tutorial</a> <span class="ref">PyTorch · train an agent to balance a pole</span></li>
-          <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://gymnasium.farama.org/introduction/create_custom_env/">Create a custom environment</a> <span class="ref">Gymnasium</span></li>
-          <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://pettingzoo.farama.org/tutorials/custom_environment/">Create a custom multi-agent environment</a> <span class="ref">PettingZoo</span></li>
-          <li><span class="icon" role="img" aria-label="Video" title="Video">🎥</span><a href="https://neuro-agent-models.github.io/">NeuroAgents workshop 2026</a> <span class="ref">talks</span></li>
-          <li><span class="icon" role="img" aria-label="Video" title="Video">🎥</span><a href="https://neuro-agent-models.github.io/2025/index.html#schedule">NeuroAgents workshop 2025</a> <span class="ref">talks</span></li>
+          <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://compneuro.neuromatch.io/tutorials/W3D4_ReinforcementLearning/student/W3D4_Tutorial1.html">Learning to predict</a> <span class="ref">Neuromatch tutorial · temporal difference learning and its link to animal learning · 50 min</span></li>
+          <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://compneuro.neuromatch.io/tutorials/W3D4_ReinforcementLearning/student/W3D4_Tutorial2.html">Multi-armed bandits</a> <span class="ref">Neuromatch tutorial · exploring vs. exploiting · 45 min</span></li>
+          <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://compneuro.neuromatch.io/tutorials/W3D4_ReinforcementLearning/student/W3D4_Tutorial3.html">Q-learning</a> <span class="ref">Neuromatch tutorial · leads into the <a href="#rl-agents">DQN tutorial</a> · 40 min</span></li>
+          <li><span class="icon" role="img" aria-label="Mini-project" title="Mini-project">🧪</span>Mini-project: <a href="#rl-agents">Train an agent and build environments</a></li>
+          <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://neuroai.neuromatch.io/w2d1-tutorial3">Neural network modularity</a> <span class="ref"><strong>Advanced</strong> · Neuromatch NeuroAI · RL agents on a navigation task</span></li>
         </ul>
 
         <h4>Kinematically embodied models: plume tracking</h4>
         <ul class="reading-list icons">
           <li><span class="icon" role="img" aria-label="Paper" title="Paper">📄</span><a href="https://www.nature.com/articles/s42256-022-00599-w">Emergent behaviour and neural dynamics in artificial agents tracking odour plumes</a> <span class="ref">Singh et al. · Nature Machine Intelligence, 2023</span></li>
-          <li><span class="icon" role="img" aria-label="Video" title="Video">🎥</span><a href="https://www.youtube.com/watch?v=uaLRWADUXb8">Tracking turbulent plumes with deep reinforcement learning</a> <span class="ref">Bing W. Brunton</span></li>
-          <li><span class="icon" role="img" aria-label="Video" title="Video">🎥</span><a href="https://www.youtube.com/watch?v=FCQe1PEe4I8">Telluride Neuromorphic Workshop 2023, Day 13</a></li>
+          <li><span class="icon" role="img" aria-label="Video" title="Video">🎥</span><span class="ref">Talks by Bing W. Brunton:</span> <a href="https://www.youtube.com/watch?v=uaLRWADUXb8">Tracking turbulent plumes with deep RL</a> <span class="ref">·</span>
+            <a href="https://www.youtube.com/watch?v=FCQe1PEe4I8">Telluride Neuromorphic Workshop 2023</a></li>
           <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://github.com/BruntonUWBio/plumetracknets">Code: plumetracknets</a> <span class="ref">GitHub</span></li>
-          <li><span class="icon" role="img" aria-label="Mini-project" title="Mini-project">🧪</span>Mini-project: <a href="mini-projects.html#plume-agent">Look inside a plume-tracking agent</a></li>
+          <li><span class="icon" role="img" aria-label="Mini-project" title="Mini-project">🧪</span>Mini-project: <a href="#plume-agent">Look inside a plume-tracking agent</a></li>
         </ul>
 
-        <h4>Neuromechanical models</h4>
+        <h4>Neuromechanical embodied models</h4>
         <ul class="reading-list icons">
           <li><span class="icon" role="img" aria-label="Paper" title="Paper">📄</span><a href="https://arxiv.org/abs/2601.08056">The embodied brain: Bridging the brain, body, and behavior with biorealistic neuromechanical models</a> <span class="ref">Wang-Chen &amp; Ramdya · 2026</span></li>
         </ul>
 
+        <h3 id="mini-projects">Mini-projects</h3>
+
+        <h4 id="fixed-points">Fixed points of a trained RNN</h4>
+        <p>Train an RNN on the 3-bit flip-flop (3BFF) task and try to extract its fixed points.</p>
+        <ol>
+          <li>Generate synthetic data for the task.</li>
+          <li>Write the training and test loop in <a href="https://docs.pytorch.org/tutorials/beginner/basics/intro.html">PyTorch</a>.</li>
+          <li>Plot the first three principal components of the hidden states, using PCA from scikit-learn.</li>
+          <li>Find the fixed points of the RNN and add them to the same plot.</li>
+          <li>Compare with <a href="https://arxiv.org/abs/1907.08549">the universality paper</a>, and across two or more random seeds.</li>
+        </ol>
+
+        <h4 id="rl-agents">Train an agent and build environments</h4>
+        <ul class="reading-list icons">
+          <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://docs.pytorch.org/tutorials/intermediate/reinforcement_q_learning.html">Reinforcement Learning (DQN) tutorial</a> <span class="ref">PyTorch · train an agent to balance a pole</span></li>
+          <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://gymnasium.farama.org/introduction/create_custom_env/">Create a custom environment</a> <span class="ref">Gymnasium</span></li>
+          <li><span class="icon" role="img" aria-label="Hands-on" title="Hands-on">💻</span><a href="https://pettingzoo.farama.org/tutorials/custom_environment/">Create a custom multi-agent environment</a> <span class="ref">PettingZoo</span></li>
+        </ul>
+
+        <h4 id="plume-agent">Look inside a plume-tracking agent</h4>
+        <p>Using the <a href="https://github.com/BruntonUWBio/plumetracknets">plumetracknets code</a>, train or evaluate an agent and view its RNN activity over time. <a href="https://github.com/BruntonUWBio/plumetracknets/blob/main/code/ppo/report_common_subspace.ipynb">This notebook</a> is a good place to start.</p>
+
         <h3>Reference material</h3>
+
+        <h4>Courses and textbooks</h4>
         <ul class="reading-list icons">
           <li><span class="icon" role="img" aria-label="Reference" title="Reference">📚</span><a href="https://compneuro.neuromatch.io/">Neuromatch Computational Neuroscience</a> <span class="ref">neural data analysis, mathematical modeling, dynamics, RL</span></li>
           <li><span class="icon" role="img" aria-label="Reference" title="Reference">📚</span><a href="https://deeplearning.neuromatch.io/">Neuromatch Deep Learning</a> <span class="ref">neural networks, optimization, representations</span></li>
           <li><span class="icon" role="img" aria-label="Reference" title="Reference">📚</span><a href="https://neuroai.neuromatch.io/">Neuromatch NeuroAI</a> <span class="ref"><strong>Advanced</strong> · connections between natural and artificial intelligence</span></li>
           <li><span class="icon" role="img" aria-label="Video" title="Video">🎥</span><a href="https://www.youtube.com/@neuromatchacademy/courses">Neuromatch playlists</a> <span class="ref">lecture videos for the courses above</span></li>
-          <li><span class="icon" role="img" aria-label="Video" title="Video">🎥</span><a href="https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/seminar-series/">Brain and Cognitive Sciences Computational Tutorials</a> <span class="ref"><strong>Advanced</strong> · MIT</span></li>
-          <li><span class="icon" role="img" aria-label="Reference" title="Reference">📚</span><a href="https://missing.csail.mit.edu/">The Missing Semester of Your CS Education</a> <span class="ref">MIT · command line, editors, version control and other everyday tools</span></li>
-          <li><span class="icon" role="img" aria-label="Reference" title="Reference">📚</span><a href="https://goodresearch.dev/">The Good Research Code Handbook</a> <span class="ref">organizing research code</span></li>
-          <li><span class="icon" role="img" aria-label="Reference" title="Reference">📚</span><a href="https://software-carpentry.org/lessons/index.html">Software Carpentry</a> <span class="ref">lessons</span></li>
-          <li><span class="icon" role="img" aria-label="Reference" title="Reference">📚</span><a href="https://datacarpentry.org/lessons/">Data Carpentry</a> <span class="ref">lessons</span></li>
+          <li><span class="icon" role="img" aria-label="Reference" title="Reference">📚</span><a href="http://incompleteideas.net/book/the-book-2nd.html">Reinforcement Learning: An Introduction</a> <span class="ref">Sutton &amp; Barto · textbook, free online</span></li>
+          <li><span class="icon" role="img" aria-label="Reference" title="Reference">📚</span><a href="https://cs221m.github.io/">Mechanistic Interpretability</a> <span class="ref">Stanford CS 221M · slides, notebooks and readings · probing, steering, causal methods, language models</span></li>
         </ul>
 
-        <p>See also: <a href="mini-projects.html">Getting started II: mini-projects and warm-up exercises</a> · <a href="coursework.html">Suggested coursework for UNC undergrads</a></p>
+        <h4>Talks and tutorial series</h4>
+        <ul class="reading-list icons">
+          <li><span class="icon" role="img" aria-label="Video" title="Video">🎥</span><a href="https://neuro-agent-models.github.io/">NeuroAgents workshop 2026</a> <span class="ref">talks</span></li>
+          <li><span class="icon" role="img" aria-label="Video" title="Video">🎥</span><a href="https://neuro-agent-models.github.io/2025/index.html#schedule">NeuroAgents workshop 2025</a> <span class="ref">talks</span></li>
+          <li><span class="icon" role="img" aria-label="Video" title="Video">🎥</span><a href="https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/seminar-series/">Brain and Cognitive Sciences Computational Tutorials</a> <span class="ref"><strong>Advanced</strong> · MIT</span></li>
+        </ul>
+
+        <h4>Coding</h4>
+        <ul class="reading-list icons">
+          <li><span class="icon" role="img" aria-label="Reference" title="Reference">📚</span><a href="https://missing.csail.mit.edu/">The Missing Semester of Your CS Education</a> <span class="ref">MIT · next:</span>
+            <a href="https://missing.csail.mit.edu/2026/debugging-profiling/">debugging and profiling</a><span class="ref">,</span>
+            <a href="https://missing.csail.mit.edu/2026/code-quality/">code quality</a><span class="ref">,</span>
+            <a href="https://missing.csail.mit.edu/2026/agentic-coding/">agentic coding</a></li>
+          <li><span class="icon" role="img" aria-label="Reference" title="Reference">📚</span><a href="https://software-carpentry.org/lessons/index.html">Software Carpentry</a> <span class="ref">lessons</span></li>
+          <li><span class="icon" role="img" aria-label="Reference" title="Reference">📚</span><a href="https://datacarpentry.org/lessons/">Data Carpentry</a> <span class="ref">lessons</span></li>
+          <li><span class="icon" role="img" aria-label="Reference" title="Reference">📚</span><a href="https://goodresearch.dev/">The Good Research Code Handbook</a> <span class="ref">organizing research code</span></li>
+        </ul>
+
+        <p>See also: <a href="coursework.html">Suggested coursework for UNC undergrads</a></p>
       </div>
     </article>
 
